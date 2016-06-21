@@ -2,6 +2,7 @@
 
 [UPDATED] Removed debug message
 
+[FIXED] Set lobby permission not working
 
 
 ## **XKits#002 Update**
