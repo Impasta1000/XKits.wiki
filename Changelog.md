@@ -1,10 +1,10 @@
-### **XKits#003 Update**
+## **XKits#003 Update**
 
 [UPDATED] Removed debug message
 
 
 
-### **XKits#002 Update**
+## **XKits#002 Update**
 21st June 2016
 
 [FIXED] Arena in "arenas.yml" not check properly, resulting in
