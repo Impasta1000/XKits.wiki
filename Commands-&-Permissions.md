@@ -1,6 +1,6 @@
 # Commands
 
-![](http://i.imgur.com/4aOzbwn.png)
+![](http://i.imgur.com/M2yugBE.png)
 
 
 # Permissions
