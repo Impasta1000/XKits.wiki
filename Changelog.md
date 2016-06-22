@@ -1,4 +1,4 @@
-![Build#005](http://i.imgur.com/9eGF6la.png)
+![](http://i.imgur.com/9eGF6la.png)
 
 ![](http://i.imgur.com/RLYmaKW.png)
 
