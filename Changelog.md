@@ -1,9 +1,13 @@
 ## **XKits#004 Update**
 22nd June 2016
 
-[ADDED] Added a KitsGUI for easier selection of kits. (Usage: /xkits kits
+[ADDED] Added a KitsGUI for easier selection of kits. (Usage: /xkits kits)
+
+[ADDED] Command to leave KitPVP Arena added (/xkits leave)
 
 [UPDATED] /xkits kits fighter has been removed. (Use /xkits kits to view list of kits)
+
+[UPDATED] Messages have been updated
 
 ## **XKits#003 Update**
 21st June 2016
