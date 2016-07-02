@@ -1,4 +1,4 @@
-# Commands
+# Permissions
 
 {| class="wikitable"
 ! Permission
@@ -17,7 +17,7 @@
 | Allow player to list available arenas.
 |}
 
-# Permissions
+# Player Commands
 
 {| class="wikitable"
 ! Player Commands
@@ -34,19 +34,23 @@
 |-
 | /xkits join <arena>
 | Join the KitPVP Arena which he has specified
-|-
-| 
-| 
-|-
-| Admin Commands
-| Description
+|}
+
+# Admin Comamnds
+
+{| class="wikitable"
+! Player Commands
+! Description
 |-
 | /xkits
-| The base command for XKits
+| Opens up Arena GUI
 |-
-| /xkits setLobby <arena>
-| Set the lobby/spawn for the Arena specified
+| /xkits leave
+| Leave current KitPVP Arena
 |-
-| /xkits deleteLobby <arena>
-| Delete lobby/spawn for the Arena specified
+| /xkits kits
+| View list of kits you can use
+|-
+| /xkits join <arena>
+| Join the KitPVP Arena which he has specified
 |}
