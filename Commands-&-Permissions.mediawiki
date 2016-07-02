@@ -1,5 +1,3 @@
-# Permissions
-
 {| class="wikitable"
 ! Permission
 ! Description
@@ -17,8 +15,6 @@
 | Allow player to list available arenas.
 |}
 
-# Player Commands
-
 {| class="wikitable"
 ! Player Commands
 ! Description
@@ -35,8 +31,6 @@
 | /xkits join <arena>
 | Join the KitPVP Arena which he has specified
 |}
-
-# Admin Comamnds
 
 {| class="wikitable"
 ! Player Commands
