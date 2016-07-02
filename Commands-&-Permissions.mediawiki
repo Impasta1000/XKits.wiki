@@ -1,0 +1,22 @@
+# Commands
+
+{| class="wikitable"
+! Permission
+! Description
+|-
+| XKits.*
+| Gives access to all XKits
+|-
+| XKits.Arena.*
+| Gives access to all Arena related utilities
+|-
+| XKits.Arena.Manage
+| Allow player to manage arenas
+|-
+| XKits.Arena.List
+| Allow player to list available arenas.
+|}
+
+# Permissions
+
+![](http://i.imgur.com/dzWDkJg.png)
