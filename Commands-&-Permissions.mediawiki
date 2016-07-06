@@ -8,28 +8,14 @@
 | XKits.Arena.*
 | Gives access to all Arena related utilities
 |-
+| XKits.Arena.Create
+| Allow player to create a new Arena
+|-
 | XKits.Arena.Manage
-| Allow player to manage arenas
+| Allow player to manage Arenas
 |-
 | XKits.Arena.List
-| Allow player to list available arenas.
-|}
-
-{| class="wikitable"
-! Player Commands
-! Description
-|-
-| /xkits
-| Opens up Arena GUI
-|-
-| /xkits leave
-| Leave current KitPVP Arena
-|-
-| /xkits kits
-| View list of kits you can use
-|-
-| /xkits join <arena>
-| Join the KitPVP Arena which he has specified
+| Allow player to list available Arenas.
 |}
 
 {| class="wikitable"
