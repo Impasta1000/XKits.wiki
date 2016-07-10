@@ -25,12 +25,6 @@
 | /xkits
 | Opens up Arena GUI
 |-
-| /xkits leave
-| Leave current KitPVP Arena
-|-
 | /xkits kits
 | View list of kits you can use
-|-
-| /xkits join <arena>
-| Join the KitPVP Arena which he has specified
 |}
